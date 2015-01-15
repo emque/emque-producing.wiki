@@ -1,6 +1,7 @@
 In order to create a new producing application, the application will require:
 
 1) A config file pointing at the message service. An example for a RabbitMQ environment would be: `amqp://username:password@rabbitmq.internal:5672`.
+
 2) Some manner of initialization. An example intializer for a Rails app might be:
 
 ```ruby
