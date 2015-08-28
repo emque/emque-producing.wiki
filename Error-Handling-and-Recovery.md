@@ -1,0 +1,1 @@
+One of Emque Producing's reasons to exist is to abstract some of Bunny's error handling. When building messaging applications, some messages are critical and some are not.
