@@ -1,3 +1,5 @@
 - Middleware
 - Connection/Channel pool
 - Bunny Versions
+- Common data model (Virtus::Model or Virtus::ValueObject)
+- Metadata in headers instead of payload
