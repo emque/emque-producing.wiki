@@ -1,5 +1,12 @@
-- Middleware
-- Connection/Channel pool
-- Bunny Versions
-- Common data model (Virtus::Model or Virtus::ValueObject)
+- Gem Versions
+  - middleware bumps to 1.1.0
+- Middleware (Dan)
+  - Review the PRs (Ryan)
+- (1.2) Bunny Versions (Dan)
+  - Add Bunny 2+ dependency in emque gemspec
+- (1.3) Common data model (Virtus::Model or Virtus::ValueObject) (Tyler)
+  - migrate producing to ValueObject
+- (2?) Connection/Channel pool (TeamSnap)
+  - Look to other projects/bunny guides on high producing volume/web server integration
+  - Use HTTP/REST interface for producing as an alternative?
 - Metadata in headers instead of payload
