@@ -1,7 +1,7 @@
-- Gem Versions
-  - middleware bumps to 1.1.0
-- Middleware (Dan)
-  - Review the PRs (Ryan)
+- <s>Gem Versions</s>
+  - <s>middleware bumps to 1.1.0</s>
+- <s>Middleware (Dan)</s>
+  - <s>Review the PRs (Ryan)</s>
 - (1.2) Bunny Versions (Dan)
   - Add Bunny 2+ dependency in emque gemspec
 - (1.3) Common data model (Virtus::Model or Virtus::ValueObject) (Tyler)
